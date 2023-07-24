@@ -1,4 +1,4 @@
-# Dataset details:
+# Load and Explore Dataset:
 There are 4 mouse embryos in the [IDR database](https://github.com/IDR/idr0044-mcdole-tardislightsheet/blob/1bb5d338bce58d4f77d334eef120ea50ae0479b3/experimentA/idr0044-experimentA-filePaths.tsv).
 
 As per the information available on [this github page](https://github.com/IDR/idr0044-mcdole-tardislightsheet/blob/1bb5d338bce58d4f77d334eef120ea50ae0479b3/experimentA/idr0044-experimentA-filePaths.tsv), the file path of each embryo within the dataset is given below:
