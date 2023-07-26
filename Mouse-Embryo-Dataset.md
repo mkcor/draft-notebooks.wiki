@@ -3,7 +3,7 @@ There are 4 mouse embryos in the [IDR database](https://github.com/IDR/idr0044-m
 
 As per the information available on [this github page](https://github.com/IDR/idr0044-mcdole-tardislightsheet/blob/1bb5d338bce58d4f77d334eef120ea50ae0479b3/experimentA/idr0044-experimentA-filePaths.tsv), the file path of each embryo within the dataset is given below:
 
-<img width="792" alt="Screenshot 2023-07-24 at 11 19 14 AM" src="https://github.com/mkcor/draft-notebooks/assets/95476298/0cee72c6-2f40-4d6f-96e9-2f8c95e030ea">
+<img width="805" alt="Screenshot 2023-07-26 at 6 38 48 PM" src="https://github.com/mkcor/draft-notebooks/assets/95476298/b7c0a477-f24a-4b4e-88a5-1e7363efc1bd">
 
 The time points (or, number of folders) in the image sequence of each embryo are:
 * Embryo1: 0-531
