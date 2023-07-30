@@ -4,7 +4,7 @@ There are 4 mouse embryos in the [IDR database](https://github.com/IDR/idr0044-m
 
 As per the information available on [this github page](https://github.com/IDR/idr0044-mcdole-tardislightsheet/blob/1bb5d338bce58d4f77d334eef120ea50ae0479b3/experimentA/idr0044-experimentA-filePaths.tsv), the file path of each embryo within the dataset is given below:
 
-![file paths](/attachments/data-file-paths.png)
+![data-file-paths](https://github.com/mkcor/draft-notebooks/blob/main/figs/data-file-paths.png)
 
 The time points (or, number of folders) in the image sequence of each embryo are:
 
@@ -18,7 +18,7 @@ We have chosen to work on the image data for Embryo2. First, we download this fo
 Within the folder of each time-point are 4 KLB files.
 For example, the folder for frame 184 of Embryo2 at location `/20180926ftp/140813/Mmu_E1_CAGTAG1.TM000184_timeFused_blending` looks like this:
 
-![folder-184](/attachments/frame-184.png)
+![frame-184](https://github.com/mkcor/draft-notebooks/blob/main/figs/frame-184.png)
 
 The script to read the X-Y projection for frame 184 of Embryo2 and save it as a file using NumPy is:
 
